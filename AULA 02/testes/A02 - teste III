@@ -1,0 +1,10 @@
+idade = int(input("Digite sua idade:"))
+ingresso = True
+
+if idade >= 18:
+    print ("Voce tem idade para ir para o show")
+if ingresso == True:
+    print ("Voce tem ingresso disponivel")
+if idade >= 18 and ingresso == True:
+    print ("Voce tem idade suficiente e ingresso disponível para assistir o show!")
+    

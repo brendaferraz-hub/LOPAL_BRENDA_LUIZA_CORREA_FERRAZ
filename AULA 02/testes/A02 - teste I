@@ -1,0 +1,6 @@
+idade = int (input( "Digite sua idade do carro:"))
+
+if idade <= 3:
+    print ("Seu carro é novo!")
+else:
+    print ("Seu carro é velho!")
